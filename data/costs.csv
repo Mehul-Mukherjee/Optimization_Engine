@@ -1,0 +1,5 @@
+source,destination,cost
+FactoryA,Warehouse1,4
+FactoryA,Warehouse2,6
+FactoryB,Warehouse1,5
+FactoryB,Warehouse2,3
